@@ -1,0 +1,1 @@
+const q=document.getElementById('stamps-q'),count=document.getElementById('count'),rows=[...document.querySelectorAll('[data-search]')];q.addEventListener('input',()=>{let n=0;const keys=q.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);for(const row of rows){row.hidden=!keys.every(k=>row.dataset.search.includes(k));if(!row.hidden)n++}count.textContent=n+' 组'});

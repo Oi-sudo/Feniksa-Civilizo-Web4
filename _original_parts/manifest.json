@@ -54,5 +54,140 @@
     ],
     "bytes": 22249133,
     "sha256": "1744e668037f627f611cd46ce1944a4770b50f3c563a3f6db91939b47908bf43"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-01.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-01-00.part",
+      "_original_parts/dialogues-202612/awakening-01-01.part"
+    ],
+    "bytes": 5916028,
+    "sha256": "94edd74831f0e761b5f79bacdab2583db03fc6a505142541cfbb801529163d82"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-02.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-02-00.part",
+      "_original_parts/dialogues-202612/awakening-02-01.part"
+    ],
+    "bytes": 4479755,
+    "sha256": "16ddc2aceee244a75b35953df50923e231e902cab784e16730010fd0d99f4b4a"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-03.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-03-00.part",
+      "_original_parts/dialogues-202612/awakening-03-01.part"
+    ],
+    "bytes": 4588977,
+    "sha256": "b8f0b00293af59302fff409cd24de7aba01195fb66fcda641046d2a412aa5485"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-04.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-04-00.part",
+      "_original_parts/dialogues-202612/awakening-04-01.part"
+    ],
+    "bytes": 4730258,
+    "sha256": "6fe88f75e151426ba1246646ce0131212d3fbee81cd8be72d1ed1aa30704d876"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-05.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-05-00.part",
+      "_original_parts/dialogues-202612/awakening-05-01.part"
+    ],
+    "bytes": 4959954,
+    "sha256": "9052d6abc6606cd70af77ec28e56a07ed6c7c64af2440fd5810f533f2e8ed205"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-06.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-06-00.part",
+      "_original_parts/dialogues-202612/awakening-06-01.part"
+    ],
+    "bytes": 6137225,
+    "sha256": "a47209c77e01995b6ae570e24b895430faec73dde4aef4221eae40893f4dc8db"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-07.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-07-00.part",
+      "_original_parts/dialogues-202612/awakening-07-01.part"
+    ],
+    "bytes": 4907037,
+    "sha256": "b4d68ff990d1ec5b3c41b62a42e3420e02639060aa7fc358c75aeabb1834fe54"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-08.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-08-00.part",
+      "_original_parts/dialogues-202612/awakening-08-01.part"
+    ],
+    "bytes": 4983862,
+    "sha256": "a7da542e36c25ae57f4012d459e1fbfe61ca0845eb349ab0c6c5dff7d4ac1321"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-09.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-09-00.part",
+      "_original_parts/dialogues-202612/awakening-09-01.part",
+      "_original_parts/dialogues-202612/awakening-09-02.part"
+    ],
+    "bytes": 7729471,
+    "sha256": "ce0621945e4724dd8fefe9aac6cdd7358ea75afa81f719ade8bc8e0e46a1e10d"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-10.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-10-00.part",
+      "_original_parts/dialogues-202612/awakening-10-01.part",
+      "_original_parts/dialogues-202612/awakening-10-02.part",
+      "_original_parts/dialogues-202612/awakening-10-03.part"
+    ],
+    "bytes": 9926487,
+    "sha256": "640a6cf9443fe0f74089fc46424231b58c089096c6157b271714a3bf13c1176a"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-11.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-11-00.part",
+      "_original_parts/dialogues-202612/awakening-11-01.part",
+      "_original_parts/dialogues-202612/awakening-11-02.part"
+    ],
+    "bytes": 8848482,
+    "sha256": "962a09bcecccb7f9a5ca069aeec4db1c642ba7d123220c603aa576cd8c90dfbb"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-12.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-12-00.part",
+      "_original_parts/dialogues-202612/awakening-12-01.part",
+      "_original_parts/dialogues-202612/awakening-12-02.part"
+    ],
+    "bytes": 8814441,
+    "sha256": "91f2a0e0d35a4ba5495f649366926823979c5925b4f3bd32485b71d9b35bfc31"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-13.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-13-00.part",
+      "_original_parts/dialogues-202612/awakening-13-01.part",
+      "_original_parts/dialogues-202612/awakening-13-02.part",
+      "_original_parts/dialogues-202612/awakening-13-03.part"
+    ],
+    "bytes": 9817921,
+    "sha256": "32bc552e0425ef5c7f13bd23bb6dd492064c26a53f5708e561057372e69f99c9"
+  },
+  {
+    "path": "museum/new-materials/dialogues/media/awakening-14.mp4",
+    "parts": [
+      "_original_parts/dialogues-202612/awakening-14-00.part",
+      "_original_parts/dialogues-202612/awakening-14-01.part",
+      "_original_parts/dialogues-202612/awakening-14-02.part",
+      "_original_parts/dialogues-202612/awakening-14-03.part"
+    ],
+    "bytes": 10237673,
+    "sha256": "0d68a9f6bfdc2a7fa9438289615315fa57aa83dafc7ced9696262bde452f6051"
   }
 ]
