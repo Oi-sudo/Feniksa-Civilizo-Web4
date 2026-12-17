@@ -189,5 +189,24 @@
     ],
     "bytes": 10237673,
     "sha256": "0d68a9f6bfdc2a7fa9438289615315fa57aa83dafc7ced9696262bde452f6051"
+  },
+  {
+    "path": "web4/buddhist-canon/word/t0310-full.docx",
+    "bytes": 4511421,
+    "sha256": "8ee912919ebc0958377f2c723f8a3bf4f4595e0ab5a3f3c0844a3322ccc66907",
+    "parts": [
+      "_original_parts/buddhist-canon/t0310-full-00.part",
+      "_original_parts/buddhist-canon/t0310-full-01.part",
+      "_original_parts/buddhist-canon/t0310-full-02.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/word/t0721-full.docx",
+    "bytes": 2613144,
+    "sha256": "00d36357ef8c074d22d67ef23c36ea4a252709c5b3858a7deb68da7471567bb5",
+    "parts": [
+      "_original_parts/buddhist-canon/t0721-full-00.part",
+      "_original_parts/buddhist-canon/t0721-full-01.part"
+    ]
   }
 ]
