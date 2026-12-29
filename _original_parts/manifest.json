@@ -208,5 +208,126 @@
       "_original_parts/buddhist-canon/t0721-full-00.part",
       "_original_parts/buddhist-canon/t0721-full-01.part"
     ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T0220-001-100.docx",
+    "bytes": 1592434,
+    "sha256": "340099ef7ee0b9b929dc93096ea1b197cfd24b010579f02dacbe082f67e68633",
+    "parts": [
+      "_original_parts/20261229-web4/340099ef7ee0b9b929dc-00.part",
+      "_original_parts/20261229-web4/340099ef7ee0b9b929dc-01.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T0220-101-200.docx",
+    "bytes": 1089126,
+    "sha256": "77da4b514d35525d0a038fd190b3be54bd3a5c8d12394f91a8e93752bb0c2b74",
+    "parts": [
+      "_original_parts/20261229-web4/77da4b514d35525d0a03-00.part",
+      "_original_parts/20261229-web4/77da4b514d35525d0a03-01.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T0220-201-300.docx",
+    "bytes": 1150434,
+    "sha256": "310ae794cfd3e4d87228b6449a87e08711468f548a43420a857178dc12b088fd",
+    "parts": [
+      "_original_parts/20261229-web4/310ae794cfd3e4d87228-00.part",
+      "_original_parts/20261229-web4/310ae794cfd3e4d87228-01.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T0220-301-400.docx",
+    "bytes": 1754371,
+    "sha256": "db2081acaa0e22b923909af4aacc2f29c110d219bd0bc9033ff2cbe116cb327b",
+    "parts": [
+      "_original_parts/20261229-web4/db2081acaa0e22b92390-00.part",
+      "_original_parts/20261229-web4/db2081acaa0e22b92390-01.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T0220-401-500.docx",
+    "bytes": 1654176,
+    "sha256": "a3dbc6b28460936f789700ccb4befa3e510be765a48657374259ef17804b981c",
+    "parts": [
+      "_original_parts/20261229-web4/a3dbc6b28460936f7897-00.part",
+      "_original_parts/20261229-web4/a3dbc6b28460936f7897-01.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T0220-501-600.docx",
+    "bytes": 2163201,
+    "sha256": "4b72f12274b2018583ca4227117c2cb9d002d5a2958fb98a65bc9eac4a554cc2",
+    "parts": [
+      "_original_parts/20261229-web4/4b72f12274b2018583ca-00.part",
+      "_original_parts/20261229-web4/4b72f12274b2018583ca-01.part",
+      "_original_parts/20261229-web4/4b72f12274b2018583ca-02.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T0279.docx",
+    "bytes": 2860767,
+    "sha256": "a20bd8a01becf4fb9d22eccb7edd1d4c29968a42410f8953d07f910ffffc3698",
+    "parts": [
+      "_original_parts/20261229-web4/a20bd8a01becf4fb9d22-00.part",
+      "_original_parts/20261229-web4/a20bd8a01becf4fb9d22-01.part",
+      "_original_parts/20261229-web4/a20bd8a01becf4fb9d22-02.part",
+      "_original_parts/20261229-web4/a20bd8a01becf4fb9d22-03.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T0310.docx",
+    "bytes": 4511421,
+    "sha256": "8ee912919ebc0958377f2c723f8a3bf4f4595e0ab5a3f3c0844a3322ccc66907",
+    "parts": [
+      "_original_parts/20261229-web4/8ee912919ebc0958377f-00.part",
+      "_original_parts/20261229-web4/8ee912919ebc0958377f-01.part",
+      "_original_parts/20261229-web4/8ee912919ebc0958377f-02.part",
+      "_original_parts/20261229-web4/8ee912919ebc0958377f-03.part",
+      "_original_parts/20261229-web4/8ee912919ebc0958377f-04.part",
+      "_original_parts/20261229-web4/8ee912919ebc0958377f-05.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T0721.docx",
+    "bytes": 2613144,
+    "sha256": "00d36357ef8c074d22d67ef23c36ea4a252709c5b3858a7deb68da7471567bb5",
+    "parts": [
+      "_original_parts/20261229-web4/00d36357ef8c074d22d6-00.part",
+      "_original_parts/20261229-web4/00d36357ef8c074d22d6-01.part",
+      "_original_parts/20261229-web4/00d36357ef8c074d22d6-02.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T1509.docx",
+    "bytes": 4260753,
+    "sha256": "191fdaf5880832dc88c70bead373386d00d123fdf0edc5e3d75979736ce8e6cb",
+    "parts": [
+      "_original_parts/20261229-web4/191fdaf5880832dc88c7-00.part",
+      "_original_parts/20261229-web4/191fdaf5880832dc88c7-01.part",
+      "_original_parts/20261229-web4/191fdaf5880832dc88c7-02.part",
+      "_original_parts/20261229-web4/191fdaf5880832dc88c7-03.part",
+      "_original_parts/20261229-web4/191fdaf5880832dc88c7-04.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/T1579.docx",
+    "bytes": 3356886,
+    "sha256": "824a91fbb0653e5f9914822b60d7b12a0042df151f31b6e3ed2ce0363eb88961",
+    "parts": [
+      "_original_parts/20261229-web4/824a91fbb0653e5f9914-00.part",
+      "_original_parts/20261229-web4/824a91fbb0653e5f9914-01.part",
+      "_original_parts/20261229-web4/824a91fbb0653e5f9914-02.part",
+      "_original_parts/20261229-web4/824a91fbb0653e5f9914-03.part"
+    ]
+  },
+  {
+    "path": "web4/buddhist-canon/recent/docs/pali-jataka.docx",
+    "bytes": 1528706,
+    "sha256": "bd0a331778120312fcc7e146401ba93a30b0c4d90f10cc55dc9f035714505214",
+    "parts": [
+      "_original_parts/20261229-web4/bd0a331778120312fcc7-00.part",
+      "_original_parts/20261229-web4/bd0a331778120312fcc7-01.part"
+    ]
   }
 ]
