@@ -7,6 +7,7 @@ shutil.copytree(root,out,ignore=shutil.ignore_patterns('.git','dist','_original_
 manifest_items=json.loads((root/'_original_parts/manifest.json').read_text())
 manifest_items+=json.loads((root/'_original_parts/manifest-20261230-canon.json').read_text())
 manifest_items+=json.loads((root/'_original_parts/manifest-20261230-huayan.json').read_text())
+manifest_items+=json.loads((root/'_original_parts/manifest-20261230-recitation.json').read_text())
 for item in manifest_items:
     data=b''.join((root/part).read_bytes() for part in item['parts'])
     if len(data)!=item['bytes'] or hashlib.sha256(data).hexdigest()!=item['sha256']:

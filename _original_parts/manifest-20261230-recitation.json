@@ -1,0 +1,187 @@
+[
+  {
+    "path": "videos/recitation-selections/clip-01.mp4",
+    "bytes": 5015088,
+    "sha256": "c7e17e962d0513be677491fdaf15ce86f5144c0b117daece763598a431aa068c",
+    "parts": [
+      "_original_parts/20261230-recitation/c7e17e962d0513be6774-00.part",
+      "_original_parts/20261230-recitation/c7e17e962d0513be6774-01.part",
+      "_original_parts/20261230-recitation/c7e17e962d0513be6774-02.part",
+      "_original_parts/20261230-recitation/c7e17e962d0513be6774-03.part",
+      "_original_parts/20261230-recitation/c7e17e962d0513be6774-04.part",
+      "_original_parts/20261230-recitation/c7e17e962d0513be6774-05.part"
+    ]
+  },
+  {
+    "path": "videos/recitation-selections/clip-02.mp4",
+    "bytes": 4354246,
+    "sha256": "e6d0960e29b173b92697555ba0c6d3e40f6e91b51467d71e8421246ef7fd3fc3",
+    "parts": [
+      "_original_parts/20261230-recitation/e6d0960e29b173b92697-00.part",
+      "_original_parts/20261230-recitation/e6d0960e29b173b92697-01.part",
+      "_original_parts/20261230-recitation/e6d0960e29b173b92697-02.part",
+      "_original_parts/20261230-recitation/e6d0960e29b173b92697-03.part",
+      "_original_parts/20261230-recitation/e6d0960e29b173b92697-04.part"
+    ]
+  },
+  {
+    "path": "videos/recitation-selections/clip-03.mp4",
+    "bytes": 5931821,
+    "sha256": "1ae5d82bbdeab54dc6b4f222e4b096e559edac4799b17b27004e482661d308dc",
+    "parts": [
+      "_original_parts/20261230-recitation/1ae5d82bbdeab54dc6b4-00.part",
+      "_original_parts/20261230-recitation/1ae5d82bbdeab54dc6b4-01.part",
+      "_original_parts/20261230-recitation/1ae5d82bbdeab54dc6b4-02.part",
+      "_original_parts/20261230-recitation/1ae5d82bbdeab54dc6b4-03.part",
+      "_original_parts/20261230-recitation/1ae5d82bbdeab54dc6b4-04.part",
+      "_original_parts/20261230-recitation/1ae5d82bbdeab54dc6b4-05.part",
+      "_original_parts/20261230-recitation/1ae5d82bbdeab54dc6b4-06.part"
+    ]
+  },
+  {
+    "path": "videos/recitation-selections/clip-04.mp4",
+    "bytes": 18991402,
+    "sha256": "496c37b10cd794dc69e6e520c6e58bcd4d52b6881aa82a5a33c44437b719476f",
+    "parts": [
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-00.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-01.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-02.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-03.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-04.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-05.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-06.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-07.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-08.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-09.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-10.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-11.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-12.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-13.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-14.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-15.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-16.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-17.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-18.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-19.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-20.part",
+      "_original_parts/20261230-recitation/496c37b10cd794dc69e6-21.part"
+    ]
+  },
+  {
+    "path": "videos/recitation-selections/clip-05.mp4",
+    "bytes": 18899553,
+    "sha256": "885da013e96abc3ff0068da3560abcbc569ab643cb666cc9dd0edf9cc86c924e",
+    "parts": [
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-00.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-01.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-02.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-03.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-04.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-05.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-06.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-07.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-08.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-09.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-10.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-11.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-12.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-13.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-14.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-15.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-16.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-17.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-18.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-19.part",
+      "_original_parts/20261230-recitation/885da013e96abc3ff006-20.part"
+    ]
+  },
+  {
+    "path": "videos/recitation-selections/clip-06.mp4",
+    "bytes": 19398149,
+    "sha256": "1ff98dec075973941d5c90d905d85f568d9bd9582f4b2270fe6f77af767b8cfe",
+    "parts": [
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-00.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-01.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-02.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-03.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-04.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-05.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-06.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-07.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-08.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-09.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-10.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-11.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-12.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-13.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-14.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-15.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-16.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-17.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-18.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-19.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-20.part",
+      "_original_parts/20261230-recitation/1ff98dec075973941d5c-21.part"
+    ]
+  },
+  {
+    "path": "videos/recitation-selections/clip-07.mp4",
+    "bytes": 7266640,
+    "sha256": "6fae6b2f2fb79fcaa6a553e877716d87b42c1fd256ee7b4b63895e6d16ac6673",
+    "parts": [
+      "_original_parts/20261230-recitation/6fae6b2f2fb79fcaa6a5-00.part",
+      "_original_parts/20261230-recitation/6fae6b2f2fb79fcaa6a5-01.part",
+      "_original_parts/20261230-recitation/6fae6b2f2fb79fcaa6a5-02.part",
+      "_original_parts/20261230-recitation/6fae6b2f2fb79fcaa6a5-03.part",
+      "_original_parts/20261230-recitation/6fae6b2f2fb79fcaa6a5-04.part",
+      "_original_parts/20261230-recitation/6fae6b2f2fb79fcaa6a5-05.part",
+      "_original_parts/20261230-recitation/6fae6b2f2fb79fcaa6a5-06.part",
+      "_original_parts/20261230-recitation/6fae6b2f2fb79fcaa6a5-07.part",
+      "_original_parts/20261230-recitation/6fae6b2f2fb79fcaa6a5-08.part"
+    ]
+  },
+  {
+    "path": "videos/recitation-selections/clip-08.mp4",
+    "bytes": 3017818,
+    "sha256": "74385d06df205e86898b745d421fbfcc8e14b51734930d75a81cda51601fe63d",
+    "parts": [
+      "_original_parts/20261230-recitation/74385d06df205e86898b-00.part",
+      "_original_parts/20261230-recitation/74385d06df205e86898b-01.part",
+      "_original_parts/20261230-recitation/74385d06df205e86898b-02.part",
+      "_original_parts/20261230-recitation/74385d06df205e86898b-03.part"
+    ]
+  },
+  {
+    "path": "videos/recitation-selections/clip-09.mp4",
+    "bytes": 7245987,
+    "sha256": "4542d5614c54c807cd962115960bb905d4dafe2349e1a28c8d1cf170be51e2a8",
+    "parts": [
+      "_original_parts/20261230-recitation/4542d5614c54c807cd96-00.part",
+      "_original_parts/20261230-recitation/4542d5614c54c807cd96-01.part",
+      "_original_parts/20261230-recitation/4542d5614c54c807cd96-02.part",
+      "_original_parts/20261230-recitation/4542d5614c54c807cd96-03.part",
+      "_original_parts/20261230-recitation/4542d5614c54c807cd96-04.part",
+      "_original_parts/20261230-recitation/4542d5614c54c807cd96-05.part",
+      "_original_parts/20261230-recitation/4542d5614c54c807cd96-06.part",
+      "_original_parts/20261230-recitation/4542d5614c54c807cd96-07.part",
+      "_original_parts/20261230-recitation/4542d5614c54c807cd96-08.part"
+    ]
+  },
+  {
+    "path": "videos/recitation-selections/clip-10.mp4",
+    "bytes": 8815788,
+    "sha256": "064ec702459d62dee25364bd274df674044fdefbc078277241e93a2f68f07e4e",
+    "parts": [
+      "_original_parts/20261230-recitation/064ec702459d62dee253-00.part",
+      "_original_parts/20261230-recitation/064ec702459d62dee253-01.part",
+      "_original_parts/20261230-recitation/064ec702459d62dee253-02.part",
+      "_original_parts/20261230-recitation/064ec702459d62dee253-03.part",
+      "_original_parts/20261230-recitation/064ec702459d62dee253-04.part",
+      "_original_parts/20261230-recitation/064ec702459d62dee253-05.part",
+      "_original_parts/20261230-recitation/064ec702459d62dee253-06.part",
+      "_original_parts/20261230-recitation/064ec702459d62dee253-07.part",
+      "_original_parts/20261230-recitation/064ec702459d62dee253-08.part",
+      "_original_parts/20261230-recitation/064ec702459d62dee253-09.part"
+    ]
+  }
+]
